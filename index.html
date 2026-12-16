@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Back Office Trades</title>
+<meta name="claude:search" content="One-page company website for Back Office Trades (a brand of Orange Route Systems LLC), an all-in-one back office for small trade businesses (electricians, plumbers, HVAC and more) in VA, MD, NC and SC. Orange hero with the three packages and prices (Starter $300, Growth $1,200, Full Service $3,000) and contact details up top, services, package details, an estimate calculator, how it works, about and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121315);--ink:light-dark(#16171a,#f1f1ef);--soft:light-dark(#5a5d63,#b4b6ba);--or:#ff5a1f;--orD:#e2470f;--char:#1c1d21;--line:light-dark(#e4e2de,#2b2d31);--panel:light-dark(#f4f2ee,#1b1c1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,58px);font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:700;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,5vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dark-btn{background:var(--char);color:#fff}
+.ghost{border-color:currentColor}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--char);color:#f1f1ef;border-bottom:1px solid #2b2d31}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Archivo,sans-serif;text-decoration:none;white-space:nowrap}
+.logo svg{flex:none}
+.links{display:flex;gap:6px;margin-left:auto;overflow-x:auto}
+.links a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:999px}
+.links a:hover{background:rgba(255,255,255,.08)}
+.links .cta{background:var(--or);color:var(--char)}
+@media(max-width:760px){.links a:not(.cta){display:none}}
+
+/* hero */
+.hero{background:var(--or);color:var(--char)}
+.hero.band{padding-block:clamp(32px,4.5vw,64px)}
+.hero h1{font-size:clamp(34px,4.6vw,52px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);margin-top:20px;max-width:34em}
+.kicker{font-weight:600;font-size:15px;margin-bottom:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.1);padding:6px 12px;border-radius:999px}
+.hero .oneline{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-weight:700;font-size:15px}.hero .oneline span{display:inline-flex;align-items:center;gap:8px}.hero .oneline span::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--char)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.reach{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:22px;font-size:15px;font-weight:600}
+.reach .it{display:inline-flex;align-items:center;gap:8px}
+.reach .it svg{flex:none}
+.phx{border:2px dashed rgba(28,29,33,.55);border-radius:8px;padding:2px 8px}
+.glance{background:var(--char);color:#f1f1ef;border-radius:22px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.glance .top{padding:10px 18px 6px;font:700 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--or)}
+.gl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:15px 18px;border-radius:14px;text-decoration:none;color:inherit}
+.gl:hover{background:#26272c}
+.gl + .gl{border-top:1px solid #2b2d31}
+.gl b{font:700 18px Archivo,sans-serif}
+.gl .w{grid-column:1;color:#b9bbbf;font-size:14px}
+.gl .amt{grid-row:1 / span 2;grid-column:2;text-align:right;font:800 24px Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.gl .amt small{display:block;font:500 12.5px Inter,sans-serif;color:#b9bbbf}
+.gl.best{background:#26272c;box-shadow:inset 0 0 0 2px var(--or);border-top-color:transparent}
+.gl.best .amt small{color:var(--or)}
+.pill{display:inline-block;vertical-align:3px;margin-left:8px;font:700 11px Inter,sans-serif;letter-spacing:.05em;text-transform:uppercase;background:var(--or);color:var(--char);padding:3px 8px;border-radius:999px}
+.glance .foot{padding:10px 18px 8px;font-size:13.5px;color:#b9bbbf}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* problem */
+.problem .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px)}
+.problem p.intro{color:var(--soft);margin-top:16px;max-width:30em}
+.leaks{display:grid;gap:0;border-top:2px solid var(--ink)}
+.leak{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.leak svg{width:36px;height:36px}
+.leak p{color:var(--soft);margin-top:4px}
+@media(max-width:860px){.problem .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* offer */
+.offer{background:var(--char);color:#f1f1ef}
+.offer .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.offer .head p{color:#b9bbbf;max-width:30em}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:#26272c;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.card svg{width:44px;height:44px}
+.card p{color:#c3c5c9;font-size:15.5px}
+.card ul{margin:4px 0 0;padding-left:18px;color:#c3c5c9;font-size:15px}
+.card li{margin:4px 0}
+.human{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;background:#26272c;border-left:5px solid var(--or);border-radius:14px;padding:16px 22px;color:#c3c5c9}
+.human strong{font:800 19px Archivo,sans-serif;color:#f1f1ef}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:minmax(0,1fr)}}
+
+/* packages */
+.packages .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.packages .head p{color:var(--soft);max-width:32em}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.tier{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.tier .tag{font:700 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--or)}
+.tier .price{font:800 22px Archivo,sans-serif;padding:10px 14px;border:2px dashed var(--line);border-radius:12px}
+.tier .price small{display:block;font:500 13px Inter,sans-serif;color:var(--soft);margin-top:2px}
+.tier p.sum{color:var(--soft);font-size:15.5px}
+.tier ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15.5px}
+.tier li{display:flex;gap:10px;align-items:flex-start}
+.tier li::before{content:"";flex:none;width:9px;height:9px;margin-top:8px;border-radius:50%;background:var(--or)}
+.tier li.plus{font-weight:600}
+.tier .btn{margin-top:auto}
+.tier.full{position:relative;background:var(--char);color:#f1f1ef;border-color:var(--char);box-shadow:0 0 0 3px var(--or),0 18px 40px rgba(0,0,0,.22);transform:translateY(-10px)}
+.tier.full .badge{position:absolute;top:-16px;left:26px;background:var(--or);color:var(--char);font:800 13px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.tier.full h3{font-size:24px}
+.tier .daily{font-size:15px;color:#f1f1ef;background:rgba(255,90,31,.16);border-radius:12px;padding:10px 14px}
+.tier .daily strong{font:800 20px Archivo,sans-serif;color:var(--or)}
+.tier .daily small{display:block;color:#b9bbbf;font-size:13px;margin-top:2px}
+details.more{border-top:1px solid #3a3c42;padding-top:12px}
+details.more summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--or)}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"+";margin-left:auto;font:700 20px Inter,sans-serif}
+details.more[open] summary::after{content:"\2212"}
+details.more summary:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
+details.more ul{margin-top:12px}
+.replaces ul li::before{background:#f1f1ef}
+@media(max-width:980px){.tier.full{transform:none;margin-top:12px}}
+.tier.full p.sum,.tier.full .price small{color:#b9bbbf}
+.tier.full .price{border-color:#3a3c42}
+.tier.full .btn{background:var(--or);color:var(--char)}
+.tier:not(.full) .btn{border-color:currentColor}
+.addons{margin-top:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 22px;color:var(--soft);font-size:15.5px}
+.addons strong{color:var(--ink)}
+.addons h3{margin-bottom:6px}
+.addons > p{color:var(--soft);font-size:15.5px;margin-bottom:14px}
+.addons ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 24px}
+.addons li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px;font-size:15.5px}
+.addons li span:last-child{color:var(--soft);white-space:nowrap;font-size:14px}
+@media(max-width:980px){.tiers{grid-template-columns:minmax(0,1fr)}}
+
+/* calculator */
+.calc{background:var(--panel)}
+.calc.band{padding-block:clamp(28px,3.5vw,48px)}
+.calc summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.calc summary::-webkit-details-marker{display:none}
+.calc summary > span{display:grid;gap:6px}
+.calc summary h2{font-size:clamp(24px,2.6vw,32px)}
+.calc summary .intro{margin-top:0}
+.calc summary::after{content:"Open the calculator";margin-left:auto;font:600 15px Inter,sans-serif;background:var(--char);color:#fff;padding:12px 20px;border-radius:999px}
+.calc details[open] summary::after{content:"Close"}
+.calc summary:focus-visible{outline:3px solid var(--or);outline-offset:4px;border-radius:12px}
+.cgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:24px}
+.calc .intro{color:var(--soft);margin-top:14px;max-width:32em}
+.calc form{display:grid;gap:14px;margin-top:16px}
+.calc label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.calc label small{font-weight:500;color:var(--soft)}
+.calc input{font:600 18px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.calc input:focus-visible{outline:3px solid var(--or);outline-offset:1px}
+.calc .eg{display:inline-block;font:600 12px Inter,sans-serif;color:var(--or);text-transform:uppercase;letter-spacing:.05em}
+.results{background:var(--char);color:#f1f1ef;border-radius:20px;padding:clamp(22px,3vw,32px);display:grid;gap:16px}
+.results h3{font-size:22px}
+.rgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{background:#26272c;border-radius:14px;padding:16px}
+.stat span{display:block;font-size:14px;color:#b9bbbf}
+.stat strong{display:block;font:800 clamp(24px,3vw,32px) Archivo,sans-serif;margin-top:4px;font-variant-numeric:tabular-nums}
+.stat.hi{background:var(--or);color:var(--char)}
+.stat.hi span{color:var(--char)}
+.results .how-calc{font-size:14px;color:#b9bbbf}
+.results .disclaim{font-size:13.5px;color:#b9bbbf;border-top:1px solid #3a3c42;padding-top:12px}
+@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;position:relative}
+.step{padding:0 18px 0 0;position:relative}
+.step .dot{width:44px;height:44px;border-radius:50%;background:var(--or);color:var(--char);display:grid;place-items:center;font:800 18px Archivo,sans-serif;position:relative;z-index:1}
+.step::before{content:"";position:absolute;top:21px;left:44px;right:0;height:3px;background:var(--or);opacity:.45}
+.step:last-child::before{display:none}
+.step h3{margin-top:18px}
+.step p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.how .note{margin-top:24px;padding:18px 22px;border-radius:14px;background:var(--panel);max-width:760px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:26px}.step{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.step h3{margin-top:8px}.step p{grid-column:2}.step::before{top:44px;left:20px;right:auto;width:3px;height:calc(100% - 18px)}}
+
+/* areas */
+.areas{background:var(--panel)}
+.areas .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.areas p.intro{color:var(--soft);margin-top:16px}
+.route svg{width:100%;height:auto;display:block}
+.fit{margin-top:22px;display:grid;gap:10px}
+.fit div{display:flex;gap:10px;align-items:flex-start}
+.fit svg{flex:none;margin-top:3px}
+@media(max-width:860px){.areas .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.about .quote{font:700 clamp(24px,2.6vw,32px)/1.2 Archivo,sans-serif}
+.about p.body{color:var(--soft);margin-top:14px}
+.badge{display:flex;align-items:center;gap:18px;background:var(--or);color:var(--char);border-radius:22px;padding:28px}
+.badge svg{flex:none;width:96px;height:96px}
+.badge h3{font-size:26px}
+.badge p{margin-top:6px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--or);color:var(--char)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.contact p.lead{margin-top:16px;font-size:18px;max-width:32em}
+.box{background:var(--char);color:#f1f1ef;border-radius:22px;padding:28px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:center;padding:14px 16px;border-radius:14px;background:#26272c}
+.row small{display:block;color:#b9bbbf;font-size:13px}
+.ph{border:2px dashed #ff8a5c;color:#ffb08f;font-weight:600}
+.box .fine{font-size:13.5px;color:#b9bbbf}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--char);color:#b9bbbf;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .band{padding-block:28px}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Back Office Trades home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#ff5a1f"/><path d="M7 20c4 0 4-10 8-10s4 10 8 10" fill="none" stroke="#1c1d21" stroke-width="3" stroke-linecap="round"/><circle cx="7" cy="20" r="2.4" fill="#fff"/><circle cx="23" cy="20" r="2.4" fill="#fff"/></svg>
+      Back Office Trades
+    </a>
+    <div class="links">
+      <a href="#offer">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="cta" href="#contact">Book a call</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <span class="kicker">
+        <svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true"><path d="M8 0 0 10h5l-1 8 8-10H7z" fill="#1c1d21"/></svg>
+        Your all-in-one back office, for every trade
+      </span>
+      <h1>Your all-in-one company. You do the work, we handle everything else.</h1>
+      <p class="lead">Marketing, leads, quotes and follow-up, your website and your Google profile, all under one roof. No other agency, app or vendor needed.</p>
+      <div class="actions">
+        <a class="btn dark-btn" href="#contact">Book an intro call</a>
+        <a class="btn ghost" href="#packages">See packages</a>
+      </div>
+      <div class="reach" aria-label="Contact details">
+        <span class="it"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3c1 6 5 12 15 15l-1 3C10 20 3 13 3 4z" fill="#1c1d21"/></svg><span class="phx">Phone number coming soon</span></span>
+        <span class="it"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" fill="#1c1d21"/><path d="M3 6l9 7 9-7" fill="none" stroke="#ff5a1f" stroke-width="2"/></svg><span class="phx">Email coming soon</span></span>
+        <span class="it"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z" fill="#1c1d21"/><circle cx="12" cy="9" r="2.6" fill="#ff5a1f"/></svg>Serving VA, MD, NC and SC</span>
+      </div>
+    </div>
+
+    <div class="glance" aria-label="Packages at a glance">
+      <p class="top">Packages at a glance</p>
+      <a class="gl" href="#packages"><b>Starter</b><span class="w">Google profile, domain, email, simple site</span><span class="amt">$300<small>a month</small></span></a>
+      <a class="gl" href="#packages"><b>Growth</b><span class="w">Starter plus a custom website and follow-up</span><span class="amt">$1,200<small>a month</small></span></a>
+      <a class="gl best" href="#packages"><b>Full Service<span class="pill">Best value</span></b><span class="w">Your whole office: ads, leads, quotes, books, payroll</span><span class="amt">$3,000<small>about $99 a day</small></span></a>
+      <p class="foot">Pay only for the services you use. Single services are available too.</p>
+    </div>
+
+  </div>
+</header>
+
+<section class="offer band" id="offer" aria-labelledby="o-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="o-h">Everything else, handled</h2>
+      <p>One company sets up your marketing, leads, follow-up and online presence, and keeps it all working, so you can stay on the tools.</p>
+    </div>
+    <div class="grid4">
+      <div class="card">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><circle cx="23" cy="23" r="10" fill="none" stroke="#1c1d21" stroke-width="4"/><path d="M30 30l9 9" stroke="#1c1d21" stroke-width="4.5" stroke-linecap="round"/></svg>
+        <h3>Done-for-you lead generation</h3>
+        <p>We find homeowners, builders and property managers in your area who need your kind of work, and bring them to you.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><rect x="12" y="15" width="28" height="22" rx="3" fill="#1c1d21"/><path d="M13 17l13 10 13-10" fill="none" stroke="#ff5a1f" stroke-width="2.5"/></svg>
+        <h3>Automated follow-up email</h3>
+        <p>Every lead and every quote gets timely, friendly follow-up in your name, so nothing goes quiet.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><rect x="10" y="13" width="32" height="24" rx="3" fill="#1c1d21"/><rect x="10" y="13" width="32" height="5" fill="#33353a"/><rect x="14" y="22" width="12" height="3" fill="#ff5a1f"/><rect x="14" y="28" width="8" height="5" rx="2" fill="#ff5a1f"/><rect x="20" y="39" width="12" height="3" rx="1" fill="#1c1d21"/></svg>
+        <h3>A custom website</h3>
+        <p>A fast, mobile-friendly site built for your shop, your services and your service area, with a clear way to ask for a quote.</p>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><path d="M26 10c-7 0-12 5-12 12 0 9 12 20 12 20s12-11 12-20c0-7-5-12-12-12z" fill="#1c1d21"/><circle cx="26" cy="22" r="5" fill="#ff5a1f"/></svg>
+        <h3>Google Business Profile setup</h3>
+        <p>Your listing filled out properly: services, service area, hours, photos and categories, so people searching nearby can find you.</p>
+      </div>
+    </div>
+    <div class="human">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#33353a"/><circle cx="20" cy="15" r="6" fill="#ff5a1f"/><path d="M9 31c2-6 6-9 11-9s9 3 11 9" fill="#ff5a1f"/></svg>
+      <strong>A real person runs your account.</strong>
+      <span>When you talk with us, it's Kody on the phone, not a call center.</span>
+    </div>
+  </div>
+</section>
+
+<section class="packages band" id="packages" aria-labelledby="pk-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="pk-h">Packages: pay for what you need</h2>
+      <p>Each package builds on the one before it. You only pay for the services we run for you.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <span class="tag">Package 1</span>
+        <h3>Starter: Get found</h3>
+        <p class="sum">The basics every shop needs to look professional and show up on Google.</p>
+        <div class="price">$300 / month</div>
+        <ul>
+          <li>Google Business Profile set up and filled out</li>
+          <li>Your own domain name</li>
+          <li>Professional email on your domain</li>
+          <li>A simple one-page site with your services and service area</li>
+        </ul>
+        <a class="btn" href="#contact">Ask about Starter</a>
+      </div>
+      <div class="tier">
+        <span class="tag">Package 2</span>
+        <h3>Growth: Get called</h3>
+        <p class="sum">A full website and follow-up that keeps every lead and quote moving.</p>
+        <div class="price">$1,200 / month</div>
+        <ul>
+          <li class="plus">Everything in Starter, plus:</li>
+          <li>A custom website built for your shop, with a quote request form</li>
+          <li>Automated follow-up email on every lead and quote</li>
+          <li>Quote requests sent straight to you</li>
+        </ul>
+        <a class="btn" href="#contact">Ask about Growth</a>
+      </div>
+      <div class="tier full">
+        <span class="badge">Best value</span>
+        <span class="tag">Package 3</span>
+        <h3>Full Service</h3>
+        <p class="sum">Your all-in-one company. You do the work, we handle everything else.</p>
+        <div class="price">$3,000 / month<small>12-month partnership</small></div>
+        <p class="daily">That's about <strong>$99 a day</strong> for a whole office behind your shop.<small>$3,000 a month × 12 months ÷ 365 days</small></p>
+        <ul>
+          <li class="plus">Everything in Growth, plus:</li>
+          <li>AI call inbox for the calls you miss</li>
+          <li>Monthly ads and lead generation</li>
+          <li>Quoting, bidding, scheduling and materials</li>
+          <li>Invoicing, bookkeeping and payroll</li>
+        </ul>
+        <details class="more">
+          <summary>See everything in Full Service</summary>
+          <ul>
+            <li>AI call inbox that answers and logs the calls you miss</li>
+            <li>Monthly ad campaigns run for you</li>
+            <li>Done-for-you lead generation</li>
+            <li>Quoting, bidding and quote follow-up</li>
+            <li>Scheduling</li>
+            <li>Materials ordering and ship dates</li>
+            <li>Job site, contract and subcontractor tracking</li>
+            <li>One tracker for everything</li>
+            <li>Invoicing and bookkeeping</li>
+            <li>Payroll</li>
+            <li>Monthly check-ins, with one real person to call</li>
+          </ul>
+        </details>
+        <details class="more replaces">
+          <summary>What it replaces</summary>
+          <ul>
+            <li>Payroll person</li>
+            <li>Bookkeeper or accountant</li>
+            <li>Receptionist and call answering</li>
+            <li>Marketing and ads person</li>
+            <li>Estimator for quoting and bidding</li>
+            <li>Office manager</li>
+            <li>Scheduler and dispatcher</li>
+            <li>Materials and purchasing coordinator</li>
+          </ul>
+        </details>
+        <a class="btn" href="#contact">Ask about Full Service</a>
+      </div>
+    </div>
+    <p class="addons"><strong>Need just one piece?</strong> Google profile setup, domain and email, a custom website, follow-up email and lead generation are each available on their own. Prices coming soon.</p>
+  </div>
+</section>
+
+<section class="calc band" aria-labelledby="cl-h">
+  <details class="wrap" id="calculator">
+  <summary><span><h2 id="cl-h">What could Full Service add for your shop?</h2><span class="intro">A quick estimate from your own numbers.</span></span></summary>
+  <div class="cgrid">
+    <div>
+      <p class="intro">The boxes start with example numbers. Change them to yours.</p>
+      <form id="calc" onsubmit="return false">
+        <label>Missed calls per week<small><span class="eg">Example, change to yours</span></small>
+          <input id="c-calls" type="number" inputmode="decimal" min="0" step="1" value="4"></label>
+        <label>How many of those calls would become jobs (%)<small><span class="eg">Example, change to yours</span></small>
+          <input id="c-rate" type="number" inputmode="decimal" min="0" max="100" step="1" value="25"></label>
+        <label>Average job value ($)<small><span class="eg">Example, change to yours</span></small>
+          <input id="c-value" type="number" inputmode="decimal" min="0" step="50" value="1000"></label>
+        <label>Hours a week you spend on office work<small><span class="eg">Example, change to yours</span></small>
+          <input id="c-hours" type="number" inputmode="decimal" min="0" step="1" value="10"></label>
+      </form>
+    </div>
+    <div class="results" aria-live="polite">
+      <h3>Your estimate with Full Service</h3>
+      <div class="rgrid">
+        <div class="stat"><span>Extra jobs a month</span><strong id="r-jobs">-</strong></div>
+        <div class="stat"><span>Extra revenue a month</span><strong id="r-rev">-</strong></div>
+        <div class="stat"><span>Office hours back a month</span><strong id="r-hrs">-</strong></div>
+        <div class="stat"><span>Full Service cost a month</span><strong>$3,000</strong></div>
+        <div class="stat hi"><span>Left after the cost</span><strong id="r-net">-</strong></div>
+        <div class="stat hi"><span>Return on each $1</span><strong id="r-roi">-</strong></div>
+      </div>
+      <p class="how-calc">How it's worked out: missed calls a week × 4.33 weeks × the share that become jobs × your average job value. Office hours back are your weekly office hours × 4.33.</p>
+      <p class="disclaim">These are estimates from the numbers you enter, not a promise of results. Nothing you type here is saved or sent anywhere.</p>
+    </div>
+  </div>
+  </details>
+</section>
+
+<section class="how band" id="how" aria-labelledby="h-h">
+  <div class="wrap">
+    <h2 id="h-h">How it works</h2>
+    <div class="steps">
+      <div class="step"><div class="dot">1</div><h3>Intro call</h3><p>We talk about your shop, the work you want more of, and where you want it.</p></div>
+      <div class="step"><div class="dot">2</div><h3>Build</h3><p>We build your website and set up your Google Business Profile and follow-up emails.</p></div>
+      <div class="step"><div class="dot">3</div><h3>Launch</h3><p>Leads start coming in, and follow-up runs on its own while you work.</p></div>
+      <div class="step"><div class="dot">4</div><h3>Monthly check-in</h3><p>We look at what's working each month and adjust, so the system keeps improving.</p></div>
+    </div>
+    <p class="note">The Full Service package runs as a 12-month partnership, because steady results come from a system that's tuned over time, not a one-off project.</p>
+  </div>
+</section>
+
+<section class="about band" id="about" aria-labelledby="ab-h">
+  <div class="wrap">
+    <div class="badge">
+      <svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#1c1d21"/><path d="M28 52c0-14 9-24 20-24s20 10 20 24" fill="#ff5a1f"/><rect x="24" y="50" width="48" height="8" rx="4" fill="#ff5a1f"/><rect x="44" y="30" width="8" height="14" rx="3" fill="#1c1d21"/><path d="M51 62l-7 10h6l-3 9 9-12h-6l3-7z" fill="#fff"/></svg>
+      <div>
+        <h3 id="ab-h">Founded by a tradesman</h3>
+        <p>Back Office Trades was started by Kody, who still works in the trades.</p>
+      </div>
+    </div>
+    <div>
+      <p class="quote">I know what your day looks like, because it's been my day too.</p>
+      <p class="body">Kody is a union electrician who builds automation and AI systems for small businesses. Kody started Back Office Trades as one place to get independent trade shops, from electricians to plumbers and HVAC, the marketing and follow-up that bigger companies pay whole teams for, all handled by someone who understands the work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact band" id="contact" aria-labelledby="c-h">
+  <div class="wrap">
+    <div>
+      <h2 id="c-h">Let's see if Back Office Trades fits your shop.</h2>
+      <p class="lead">Book a short intro call. We'll look at how leads reach you today and what we'd set up first. No pressure, and you'll talk to Kody directly.</p>
+    </div>
+    <div class="box" aria-label="Contact details">
+      <div class="row ph">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3c1 6 5 12 15 15l-1 3C10 20 3 13 3 4z" fill="#ff8a5c"/></svg>
+        <span>Phone number coming soon<small>Placeholder until the business line is set up</small></span>
+      </div>
+      <div class="row ph">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" fill="#ff8a5c"/><path d="M3 6l9 7 9-7" fill="none" stroke="#1c1d21" stroke-width="2"/></svg>
+        <span>Email coming soon<small>Placeholder until the domain email is set up</small></span>
+      </div>
+      <p class="fine">Serving Virginia, Maryland, North Carolina and South Carolina.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="band"><div class="wrap">
+    <span>© <span id="yr">2026</span> Back Office Trades, a brand of Orange Route Systems LLC.</span>
+    <a href="#top">Back to top</a>
+  </div></div>
+</footer>
+
+<script>
+{const $=id=>document.getElementById(id);
+const usd=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+const num=id=>{const v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0};
+const COST=3000,WEEKS=52/12;
+function calc(){
+  const calls=num('c-calls'),rate=Math.min(num('c-rate'),100)/100,val=num('c-value'),hrs=num('c-hours');
+  const jobs=calls*WEEKS*rate,rev=jobs*val,net=rev-COST;
+  $('r-jobs').textContent=jobs.toFixed(1);
+  $('r-rev').textContent=usd.format(rev);
+  $('r-hrs').textContent=Math.round(hrs*WEEKS)+' hrs';
+  $('r-net').textContent=(net<0?'-':'')+usd.format(Math.abs(net));
+  $('r-roi').textContent='$'+(rev/COST).toFixed(2);
+}
+const f=$('calc');if(f){f.addEventListener('input',calc);calc();}
+const openCalc=()=>{if(location.hash==='#calculator'){const d=$('calculator');if(d)d.open=true;}};openCalc();addEventListener('hashchange',openCalc);}
+</script>
+<script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>
