@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Back Office Trades</title>
-<meta name="claude:search" content="One-page company website for Back Office Trades (a brand of Orange Route Systems LLC), an all-in-one back office for small trade businesses (electricians, plumbers, HVAC and more) in VA, MD, NC and SC. Orange hero with the three packages and prices (Starter $300, Growth $1,200, Full Service $3,000) and contact details up top, services, package details, an estimate calculator, how it works, about and contact.">
+<meta name="description" content="Back Office Trades runs the office for established trade shops with crews in the field: dispatch, quoting, invoicing, bookkeeping, payroll and marketing, all under one roof. Serving VA, MD, NC and SC.">
+<link rel="canonical" href="https://backofficetrades.com/">
+<meta property="og:title" content="Back Office Trades: the back office for growing trade shops">
+<meta property="og:description" content="You do the work, we handle everything else. Dispatch, quoting, invoicing, bookkeeping, payroll and marketing for electrical, plumbing, HVAC and other trade shops.">
+<meta property="og:url" content="https://backofficetrades.com/">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="One-page company website for Back Office Trades (a brand of Orange Route Systems LLC), an all-in-one back office for established, medium-sized trade shops with crews (electricians, plumbers, HVAC and more) in VA, MD, NC and SC. Orange hero with the three packages and prices (Starter $300, Growth $1,200, Full Service $3,000) and contact details up top, services, package details, an estimate calculator, how it works, about and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -172,6 +178,9 @@ details.more ul{margin-top:12px}
 .step:last-child::before{display:none}
 .step h3{margin-top:18px}
 .step p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.fit{list-style:none;margin:0 0 30px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.fit li{background:#26272c;border-radius:12px;padding:14px 16px;color:#c3c5c9;font-size:15px;line-height:1.45}
+.fit li b{display:block;color:#f1f1ef;font-family:Archivo,sans-serif;font-size:16px;margin-bottom:2px}
 .how .note{margin-top:24px;padding:18px 22px;border-radius:14px;background:var(--panel);max-width:760px}
 @media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:26px}.step{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.step h3{margin-top:8px}.step p{grid-column:2}.step::before{top:44px;left:20px;right:auto;width:3px;height:calc(100% - 18px)}}
 
@@ -235,10 +244,10 @@ footer .band{padding-block:28px}
     <div>
       <span class="kicker">
         <svg width="14" height="18" viewBox="0 0 14 18" aria-hidden="true"><path d="M8 0 0 10h5l-1 8 8-10H7z" fill="#1c1d21"/></svg>
-        Your all-in-one back office, for every trade
+        The back office for growing trade shops
       </span>
       <h1>Your all-in-one company. You do the work, we handle everything else.</h1>
-      <p class="lead">Marketing, leads, quotes and follow-up, your website and your Google profile, all under one roof. No other agency, app or vendor needed.</p>
+      <p class="lead">Built for established shops with crews and trucks on the road. Dispatch, quoting, invoicing, bookkeeping, payroll and marketing, all under one roof, without hiring a full office team.</p>
       <div class="actions">
         <a class="btn dark-btn" href="#contact">Book an intro call</a>
         <a class="btn ghost" href="#packages">See packages</a>
@@ -265,13 +274,19 @@ footer .band{padding-block:28px}
   <div class="wrap">
     <div class="head">
       <h2 id="o-h">Everything else, handled</h2>
-      <p>One company sets up your marketing, leads, follow-up and online presence, and keeps it all working, so you can stay on the tools.</p>
+      <p>Once a shop has crews in the field, the office becomes the bottleneck. We set up and run the systems behind your business, so your people stay on the work and you stay on growing it.</p>
     </div>
+    <ul class="fit" aria-label="Who it's for">
+      <li><b>Crews in the field</b>Several jobs and trucks running at the same time.</li>
+      <li><b>An office stretched thin</b>Calls, quotes and invoices waiting on one or two people.</li>
+      <li><b>Owner doing paperwork</b>Estimates, payroll and books done at night or on weekends.</li>
+      <li><b>Ready for the next step</b>Growing, but not ready to hire a whole office staff.</li>
+    </ul>
     <div class="grid4">
       <div class="card">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><circle cx="23" cy="23" r="10" fill="none" stroke="#1c1d21" stroke-width="4"/><path d="M30 30l9 9" stroke="#1c1d21" stroke-width="4.5" stroke-linecap="round"/></svg>
         <h3>Done-for-you lead generation</h3>
-        <p>We find homeowners, builders and property managers in your area who need your kind of work, and bring them to you.</p>
+        <p>We find general contractors, builders, property managers and commercial clients in your area who need your kind of work, and bring them to you.</p>
       </div>
       <div class="card">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><rect x="12" y="15" width="28" height="22" rx="3" fill="#1c1d21"/><path d="M13 17l13 10 13-10" fill="none" stroke="#ff5a1f" stroke-width="2.5"/></svg>
@@ -281,7 +296,7 @@ footer .band{padding-block:28px}
       <div class="card">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><rect x="10" y="13" width="32" height="24" rx="3" fill="#1c1d21"/><rect x="10" y="13" width="32" height="5" fill="#33353a"/><rect x="14" y="22" width="12" height="3" fill="#ff5a1f"/><rect x="14" y="28" width="8" height="5" rx="2" fill="#ff5a1f"/><rect x="20" y="39" width="12" height="3" rx="1" fill="#1c1d21"/></svg>
         <h3>A custom website</h3>
-        <p>A fast, mobile-friendly site built for your shop, your services and your service area, with a clear way to ask for a quote.</p>
+        <p>A fast, mobile-friendly site built for your company, your services and your service area, with a clear way to ask for a quote.</p>
       </div>
       <div class="card">
         <svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" rx="14" fill="#ff5a1f"/><path d="M26 10c-7 0-12 5-12 12 0 9 12 20 12 20s12-11 12-20c0-7-5-12-12-12z" fill="#1c1d21"/><circle cx="26" cy="22" r="5" fill="#ff5a1f"/></svg>
@@ -307,7 +322,7 @@ footer .band{padding-block:28px}
       <div class="tier">
         <span class="tag">Package 1</span>
         <h3>Starter: Get found</h3>
-        <p class="sum">The basics every shop needs to look professional and show up on Google.</p>
+        <p class="sum">For a newer shop or a new location: look professional and show up on Google.</p>
         <div class="price">$300 / month</div>
         <ul>
           <li>Google Business Profile set up and filled out</li>
@@ -320,11 +335,11 @@ footer .band{padding-block:28px}
       <div class="tier">
         <span class="tag">Package 2</span>
         <h3>Growth: Get called</h3>
-        <p class="sum">A full website and follow-up that keeps every lead and quote moving.</p>
+        <p class="sum">For shops chasing more and bigger work: a full website and follow-up that keeps every lead and quote moving.</p>
         <div class="price">$1,200 / month</div>
         <ul>
           <li class="plus">Everything in Starter, plus:</li>
-          <li>A custom website built for your shop, with a quote request form</li>
+          <li>A custom website built for your company, with a quote request form</li>
           <li>Automated follow-up email on every lead and quote</li>
           <li>Quote requests sent straight to you</li>
         </ul>
@@ -334,9 +349,9 @@ footer .band{padding-block:28px}
         <span class="badge">Best value</span>
         <span class="tag">Package 3</span>
         <h3>Full Service</h3>
-        <p class="sum">Your all-in-one company. You do the work, we handle everything else.</p>
+        <p class="sum">Your whole back office, for shops with crews on the road. You do the work, we handle everything else.</p>
         <div class="price">$3,000 / month<small>12-month partnership</small></div>
-        <p class="daily">That's about <strong>$99 a day</strong> for a whole office behind your shop.<small>$3,000 a month × 12 months ÷ 365 days</small></p>
+        <p class="daily">That's about <strong>$99 a day</strong> for a whole office behind your crews.<small>$3,000 a month × 12 months ÷ 365 days</small></p>
         <ul>
           <li class="plus">Everything in Growth, plus:</li>
           <li>AI call inbox for the calls you miss</li>
@@ -351,7 +366,7 @@ footer .band{padding-block:28px}
             <li>Monthly ad campaigns run for you</li>
             <li>Done-for-you lead generation</li>
             <li>Quoting, bidding and quote follow-up</li>
-            <li>Scheduling</li>
+            <li>Scheduling and dispatch across your crews</li>
             <li>Materials ordering and ship dates</li>
             <li>Job site, contract and subcontractor tracking</li>
             <li>One tracker for everything</li>
@@ -382,19 +397,19 @@ footer .band{padding-block:28px}
 
 <section class="calc band" aria-labelledby="cl-h">
   <details class="wrap" id="calculator">
-  <summary><span><h2 id="cl-h">What could Full Service add for your shop?</h2><span class="intro">A quick estimate from your own numbers.</span></span></summary>
+  <summary><span><h2 id="cl-h">What could Full Service add for your company?</h2><span class="intro">A quick estimate from your own numbers.</span></span></summary>
   <div class="cgrid">
     <div>
       <p class="intro">The boxes start with example numbers. Change them to yours.</p>
       <form id="calc" onsubmit="return false">
         <label>Missed calls per week<small><span class="eg">Example, change to yours</span></small>
-          <input id="c-calls" type="number" inputmode="decimal" min="0" step="1" value="4"></label>
+          <input id="c-calls" type="number" inputmode="decimal" min="0" step="1" value="6"></label>
         <label>How many of those calls would become jobs (%)<small><span class="eg">Example, change to yours</span></small>
           <input id="c-rate" type="number" inputmode="decimal" min="0" max="100" step="1" value="25"></label>
         <label>Average job value ($)<small><span class="eg">Example, change to yours</span></small>
           <input id="c-value" type="number" inputmode="decimal" min="0" step="50" value="1000"></label>
-        <label>Hours a week you spend on office work<small><span class="eg">Example, change to yours</span></small>
-          <input id="c-hours" type="number" inputmode="decimal" min="0" step="1" value="10"></label>
+        <label>Office hours a week, yours and your staff's<small><span class="eg">Example, change to yours</span></small>
+          <input id="c-hours" type="number" inputmode="decimal" min="0" step="1" value="20"></label>
       </form>
     </div>
     <div class="results" aria-live="polite">
@@ -418,10 +433,10 @@ footer .band{padding-block:28px}
   <div class="wrap">
     <h2 id="h-h">How it works</h2>
     <div class="steps">
-      <div class="step"><div class="dot">1</div><h3>Intro call</h3><p>We talk about your shop, the work you want more of, and where you want it.</p></div>
-      <div class="step"><div class="dot">2</div><h3>Build</h3><p>We build your website and set up your Google Business Profile and follow-up emails.</p></div>
-      <div class="step"><div class="dot">3</div><h3>Launch</h3><p>Leads start coming in, and follow-up runs on its own while you work.</p></div>
-      <div class="step"><div class="dot">4</div><h3>Monthly check-in</h3><p>We look at what's working each month and adjust, so the system keeps improving.</p></div>
+      <div class="step"><div class="dot">1</div><h3>Intro call</h3><p>We walk through how your office runs today: calls, quotes, scheduling, invoicing and payroll, and where work and money slip through.</p></div>
+      <div class="step"><div class="dot">2</div><h3>Set up</h3><p>We put your jobs, crews and customers in one system and set up every part your package covers, from your website to your books.</p></div>
+      <div class="step"><div class="dot">3</div><h3>Launch</h3><p>Calls get answered, quotes get followed up and invoices go out on time, while your crews stay on the job.</p></div>
+      <div class="step"><div class="dot">4</div><h3>Monthly check-in</h3><p>We go over the numbers with you each month and adjust as you add crews, trucks and work.</p></div>
     </div>
     <p class="note">The Full Service package runs as a 12-month partnership, because steady results come from a system that's tuned over time, not a one-off project.</p>
   </div>
@@ -438,7 +453,7 @@ footer .band{padding-block:28px}
     </div>
     <div>
       <p class="quote">I know what your day looks like, because it's been my day too.</p>
-      <p class="body">Kody is a union electrician who builds automation and AI systems for small businesses. Kody started Back Office Trades as one place to get independent trade shops, from electricians to plumbers and HVAC, the marketing and follow-up that bigger companies pay whole teams for, all handled by someone who understands the work.</p>
+      <p class="body">Kody is a union electrician who builds automation and AI systems for trade businesses. Kody started Back Office Trades to give independent trade companies, from electrical to plumbing and HVAC, the office that bigger companies pay whole teams for, run by someone who understands the work.</p>
     </div>
   </div>
 </section>
@@ -446,8 +461,8 @@ footer .band{padding-block:28px}
 <section class="contact band" id="contact" aria-labelledby="c-h">
   <div class="wrap">
     <div>
-      <h2 id="c-h">Let's see if Back Office Trades fits your shop.</h2>
-      <p class="lead">Book a short intro call. We'll look at how leads reach you today and what we'd set up first. No pressure, and you'll talk to Kody directly.</p>
+      <h2 id="c-h">Let's see if Back Office Trades fits your company.</h2>
+      <p class="lead">Book a short intro call. We'll look at how your office runs today and what we'd take off your plate first. No pressure, and you'll talk to Kody directly.</p>
     </div>
     <div class="box" aria-label="Contact details">
       <div class="row ph">
