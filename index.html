@@ -32,7 +32,7 @@
 <meta property="og:description" content="You do the work, we handle everything else. Dispatch, quoting, invoicing, bookkeeping, payroll and marketing for electrical, plumbing, HVAC and other trade shops.">
 <meta property="og:url" content="https://backofficetrades.com/">
 <meta property="og:type" content="website">
-<meta name="claude:search" content="One-page company website for Back Office Trades (a brand of Orange Route Systems LLC), an all-in-one back office for established, medium-sized trade shops with crews (electricians, plumbers, HVAC and more) in VA, MD, NC and SC. Orange hero with the three packages and prices (Starter $300, Growth $1,200, Full Service $3,000 for up to 20 employees, about $100 a month per extra employee) and contact details up top, services, package details, an estimate calculator, how it works, about and contact.">
+<meta name="claude:search" content="One-page company website for Back Office Trades (a brand of Orange Route Systems LLC), an all-in-one back office for established, medium-sized trade shops with crews (electricians, plumbers, HVAC and more) in VA, MD, NC and SC. Orange hero with the three packages and prices (Starter $300, Growth $1,200, Full Service $3,000 for up to 20 employees, about $75 a month per extra employee) and contact details up top, services, package details, an estimate calculator, how it works, about and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -238,6 +238,24 @@ a.row{color:#f1f1ef;text-decoration:none;font-weight:600;transition:background .
 a.row:hover,a.row:focus-visible{background:#33353a}
 .ph{border:2px dashed #ff8a5c;color:#ffb08f;font-weight:600}
 .box .fine{font-size:13.5px;color:#b9bbbf}
+.contact .wrap{align-items:start}
+.qform{margin-top:28px;background:var(--char);color:#f1f1ef;border-radius:22px;padding:clamp(20px,3vw,28px);display:grid;gap:14px}
+.qform h3{font-size:24px}
+.qform .sub{color:#b9bbbf;font-size:14.5px;margin-top:-6px}
+.qform .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.qform label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#e4e2de}
+.qform label span.opt{font-weight:400;color:#9a9ca1}
+.qform input,.qform select,.qform textarea{width:100%;box-sizing:border-box;min-height:46px;padding:10px 14px;border-radius:12px;border:1.5px solid #3a3c42;background:#26272c;color:#f1f1ef;font:400 16px Inter,sans-serif}
+.qform textarea{min-height:96px;resize:vertical}
+.qform input:focus-visible,.qform select:focus-visible,.qform textarea:focus-visible{outline:3px solid var(--or);outline-offset:1px;border-color:var(--or)}
+.qform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.qform button{cursor:pointer;background:var(--or);color:var(--char);border:0;justify-self:start}
+.qform button:hover{background:#ff7a47}
+.qform button[disabled]{opacity:.6;cursor:wait}
+.qform .msg{font-size:15px;margin:0;min-height:1.2em}
+.qform .msg.ok{color:#8fe3a8}.qform .msg.err{color:#ffb08f}
+.qform .fine{font-size:13px;color:#9a9ca1;margin:0}
+@media(max-width:560px){.qform .two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 
 footer{background:var(--char);color:#b9bbbf;font-size:14px}
@@ -259,7 +277,7 @@ footer .band{padding-block:28px}
       <a href="#how">How it works</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
-      <a class="cta" href="#contact">Book a call</a>
+      <a class="cta" href="#quote">Get a quote</a>
     </div>
   </div>
 </nav>
@@ -355,7 +373,7 @@ footer .band{padding-block:28px}
           <li>Professional email on your domain</li>
           <li>A simple one-page site with your services and service area</li>
         </ul>
-        <a class="btn" href="#contact">Ask about Starter</a>
+        <a class="btn" href="#quote" data-pkg="Starter">Ask about Starter</a>
       </div>
       <div class="tier">
         <span class="tag">Package 2</span>
@@ -368,14 +386,14 @@ footer .band{padding-block:28px}
           <li>Automated follow-up email on every lead and quote</li>
           <li>Quote requests sent straight to you</li>
         </ul>
-        <a class="btn" href="#contact">Ask about Growth</a>
+        <a class="btn" href="#quote" data-pkg="Growth">Ask about Growth</a>
       </div>
       <div class="tier full">
         <span class="badge">Best value</span>
         <span class="tag">Package 3</span>
         <h3>Full Service</h3>
         <p class="sum">Your whole back office, for shops with crews on the road. You do the work, we handle everything else.</p>
-        <div class="price">$3,000 / month<small>12-month partnership</small><small>Covers up to 20 employees, then about $100 a month for each extra employee</small></div>
+        <div class="price">$3,000 / month<small>12-month partnership</small><small>Covers up to 20 employees, then about $75 a month for each extra employee</small></div>
         <p class="daily">That's about <strong>$99 a day</strong> for a whole office behind your crews.<small>$3,000 a month × 12 months ÷ 365 days</small></p>
         <ul>
           <li class="plus">Everything in Growth, plus:</li>
@@ -413,7 +431,7 @@ footer .band{padding-block:28px}
             <li>Materials and purchasing coordinator</li>
           </ul>
         </details>
-        <a class="btn" href="#contact">Ask about Full Service</a>
+        <a class="btn" href="#quote" data-pkg="Full Service">Ask about Full Service</a>
       </div>
     </div>
     <p class="addons"><strong>Need just one piece?</strong> Google profile setup, domain and email, a custom website, follow-up email and lead generation are each available on their own. Prices coming soon.</p>
@@ -463,7 +481,7 @@ footer .band{padding-block:28px}
       <div class="step"><div class="dot">3</div><h3>Launch</h3><p>Calls get answered, quotes get followed up and invoices go out on time, while your crews stay on the job.</p></div>
       <div class="step"><div class="dot">4</div><h3>Monthly check-in</h3><p>We go over the numbers with you each month and adjust as you add crews, trucks and work.</p></div>
     </div>
-    <p class="note">The Full Service package runs as a 12-month partnership, because steady results come from a system that's tuned over time, not a one-off project. It covers up to 20 employees, then about $100 a month for each extra employee.</p>
+    <p class="note">The Full Service package runs as a 12-month partnership, because steady results come from a system that's tuned over time, not a one-off project. It covers up to 20 employees, then about $75 a month for each extra employee.</p>
   </div>
 </section>
 
@@ -487,7 +505,30 @@ footer .band{padding-block:28px}
   <div class="wrap">
     <div>
       <h2 id="c-h">Let's see if Back Office Trades fits your company.</h2>
-      <p class="lead">Call or email Kody to book a short intro call. We'll look at how your office runs today and what we'd take off your plate first. No pressure, and you'll talk to Kody directly.</p>
+      <p class="lead">Ask for a quote below, or call or email Kody to book a short intro call. We'll look at how your office runs today and what we'd take off your plate first. No pressure, and you'll talk to Kody directly.</p>
+      <form class="qform" id="quote" action="https://kodyinkontrol.app.n8n.cloud/webhook/bot-quote" method="post" novalidate>
+        <h3>Get a quote</h3>
+        <p class="sub">Tell us about your shop and Kody will get back to you.</p>
+        <div class="two">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
+          <label>Company<input name="company" autocomplete="organization" maxlength="160"></label>
+        </div>
+        <div class="two">
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" maxlength="160"></label>
+        </div>
+        <div class="two">
+          <label>Trade<select name="trade"><option value="">Choose one</option><option>Electrical</option><option>Plumbing</option><option>HVAC</option><option>Roofing</option><option>General contracting</option><option>Landscaping</option><option>Other</option></select></label>
+          <label>Crew size<select name="crew_size"><option value="">Choose one</option><option>1 to 5</option><option>6 to 20</option><option>21 to 50</option><option>More than 50</option></select></label>
+        </div>
+        <label>Package<select name="package" id="q-pkg"><option value="">Not sure yet</option><option>Starter</option><option>Growth</option><option>Full Service</option></select></label>
+        <label>What would you like taken off your plate? <span class="opt">(optional)</span><textarea name="message" maxlength="2000"></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <input type="hidden" name="source" value="backofficetrades.com quote form">
+        <button class="btn" type="submit">Send my request</button>
+        <p class="msg" id="q-msg" role="status" aria-live="polite"></p>
+        <p class="fine">Add a phone number or an email so Kody can reach you.</p>
+      </form>
     </div>
     <div class="box" aria-label="Contact details">
       <a class="row" href="tel:+15405008688">
@@ -528,6 +569,24 @@ function calc(){
 }
 const f=$('calc');if(f){f.addEventListener('input',calc);calc();}
 const openCalc=()=>{if(location.hash==='#calculator'){const d=$('calculator');if(d)d.open=true;}};openCalc();addEventListener('hashchange',openCalc);}
+</script>
+<script>
+{const f=document.getElementById('quote'),m=document.getElementById('q-msg'),pk=document.getElementById('q-pkg');
+document.querySelectorAll('a[data-pkg]').forEach(a=>a.addEventListener('click',()=>{if(pk)pk.value=a.dataset.pkg;}));
+if(f){f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=new FormData(f),name=(d.get('name')||'').trim(),email=(d.get('email')||'').trim(),phone=(d.get('phone')||'').replace(/\D/g,'');
+  const say=(t,c)=>{m.textContent=t;m.className='msg '+c;};
+  if(!name){say('Please add your name.','err');f.name.focus();return;}
+  if(phone.length<10&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){say('Please add a phone number or an email so Kody can reach you.','err');f.phone.focus();return;}
+  const b=f.querySelector('button');b.disabled=true;say('Sending...','');
+  try{
+    const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(d)});
+    if(!r.ok)throw new Error(r.status);
+    f.reset();say('Thanks, '+name.split(' ')[0]+'. Your request is in, and Kody will be in touch.','ok');
+  }catch(err){say('That didn\'t go through. Please call (540) 500-8688 or email kody@backofficetrades.com.','err');}
+  finally{b.disabled=false;}
+});}}
 </script>
 <script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
 </body>
